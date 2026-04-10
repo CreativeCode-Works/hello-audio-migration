@@ -1,0 +1,21 @@
+# Credentials
+*-key.json
+serviceAccountKey.json
+.env
+
+# Data
+*.csv
+audio/
+audio_downloads/
+temp_audio/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
